@@ -37,3 +37,7 @@ Services shortcuts only fire with ⌘ or ⌃; an ⌥-only shortcut is delivered 
 
 Add an entry to the `hotkeys` array in `Sources/main.swift` (key code, modifiers, optional app bundle id, action),
 then run `./scripts/install.sh`.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
